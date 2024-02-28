@@ -6,4 +6,4 @@
 * second simulation
 > types of simulation
 
-****link to second page****
+[second page](https://github.com/desyd/PythonTest/wiki/Second-Wiki-Page)
